@@ -1,7 +1,7 @@
 {
-  "section_offset": 10,
-  "last_run": "2026-12-19T03:32:52.593860+00:00",
-  "quota_exhausted": false,
+  "section_offset": 0,
+  "last_run": "2026-12-19T06:31:32.608881+00:00",
+  "quota_exhausted": true,
   "last_scan": {
     "UCloWBBZ3E9b9NGW3r30DN5A": 1797651150,
     "UCsDTy8jvHcwMvSZf_JGi-FA": 1797651150,
@@ -267,8 +267,8 @@
     "UCQZ18Tr_bEqo6-0S9z1psPw": 1797640292,
     "UCguFuMcHqNX4qF-JaJg9KKw": 1797640292,
     "UCHfEz1mbYhQR-GxVi1RrNXw": 1797640292,
-    "UCdI0UA27karDChnhnboHmqQ": 1797640300,
-    "UCgEI7TvwuNGVGpd1M0icWJQ": 1797640300,
+    "UCdI0UA27karDChnhnboHmqQ": 1797661884,
+    "UCgEI7TvwuNGVGpd1M0icWJQ": 1797661884,
     "UCv3rFzn-GHGtqzXiaq3sWNg": 1797651073,
     "UCdF5Q5QVbYstYrTfpgUl0ZA": 1797651073,
     "UCHCR4UFsGwd_VcDa0-a4haw": 1797651073,
